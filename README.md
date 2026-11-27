@@ -25,11 +25,14 @@ https://t.me/androidryukimodsdiscussions/2722
 ## Requirements
 - arm64-v8a architecture
 - Android 9 (SDK 28) and up
-- HIDL audio service
 - Magisk or Kitsune Mask or KernelSU or Apatch installed (Recommended to use Magisk Delta/Kitsune Mask for systemless early init mount manifest.xml if your ROM is Read-Only https://t.me/ryukinotes/49)
 - Moto Core Magisk Module installed https://github.com/reiryuki/Moto-Core-Magisk-Module except you are in Motorola ROM
 
 ## Download Links and Changelog
+
+v1.0.6 https://github.com/reiryuki/Dolby-Audio-Moto-G-Pro-Magisk-Module
+- Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
+- Fix sepolicy denials in Android 17
 
 v1.0.5 https://move2link.co/a59b128
 - Update libmagiskpolicy.so from Magisk (debug) 31.0 (31000)
@@ -69,11 +72,6 @@ v9.8
 v9.7
 - Fix wrong manifest.xml location patch target in latest Magisk version
 
-v9.6
-- Tidy up aml.sh
-- Exclude \*audio\*effects\*haptic\*.xml
-- Fix wrong file permissions in some ROMs
-
 ## Download Tutorial
 https://t.me/ryukinotes/97
 
@@ -97,6 +95,7 @@ Possibility of bootloop or even softbrick or a service failure on Read-Only ROM 
 
 ## Optionals
 - https://t.me/ryukinotes/8
+- https://t.me/ryukinotes/101
 - Global: https://t.me/ryukinotes/35
 - Stream: https://t.me/ryukinotes/52
 

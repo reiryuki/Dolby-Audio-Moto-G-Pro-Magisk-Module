@@ -25,10 +25,3 @@ rm -f /data/vendor/dolby/dax_sqlite3.db
 resetprop -p --delete persist.vendor.audio_fx.current
 
 
-
-
-
-
-
-
-

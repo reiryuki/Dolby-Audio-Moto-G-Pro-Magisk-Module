@@ -31,7 +31,7 @@ https://t.me/androidryukimodsdiscussions/2722
 
 ## Download Links and Changelog
 
-v1.0.6 https://github.com/reiryuki/Dolby-Audio-Moto-G-Pro-Magisk-Module
+v1.0.6 https://move2link.co/2435bad
 - Add a new optional dolby.bass_freq to change bass-enhancer-cutoff-frequency values. Please read Optionals below.
 - Fix sepolicy denials in Android 17
 
